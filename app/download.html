@@ -1,0 +1,274 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download  App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-hover: #4f46e5;
+            --bg-color: #0f172a;
+            --surface: #1e293b;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(99, 102, 241, 0.15), transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(236, 72, 153, 0.15), transparent 25%);
+        }
+
+        .container {
+            background-color: var(--surface);
+            padding: 3rem;
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .icon-container {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), #ec4899);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 2rem;
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
+        }
+
+        .icon-container svg {
+            width: 40px;
+            height: 40px;
+            color: white;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(to right, #fff, #cbd5e1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p.subtitle {
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .btn.primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+            border: none;
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+        }
+
+        .btn.primary:hover {
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.5);
+        }
+
+        .stats {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .stats svg {
+            width: 20px;
+            height: 20px;
+            color: #10b981;
+        }
+
+        .download-count {
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        /* Progress Bar Styles */
+        .progress-wrapper {
+            display: none;
+            margin-top: 2rem;
+        }
+
+        .progress-bar-container {
+            width: 100%;
+            height: 8px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 0.5rem;
+        }
+
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--primary), #ec4899);
+            border-radius: 4px;
+            transition: width 0.1s ease;
+        }
+
+        .progress-text {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="icon-container">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+        </div>
+        
+        <h1>Star Plus App</h1>
+        <p class="subtitle">Experience the ultimate live sports streaming right on your devices. Download the APK for Android or Smart TV.</p>
+
+      
+        <div id="button-group">
+            <button class="btn primary" onclick="startDownload('Smart TV', 'https://github.com/Bintangelfandri/STARPLUS/releases/download/v1.3.0/Startplus_V130_DRM.apk')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"></rect><polyline points="17 2 12 7 7 2"></polyline></svg>
+                Download for Smart TV
+            </button>
+
+            <button class="btn" onclick="startDownload('Android', 'https://github.com/Bintangelfandri/STARPLUS/releases/download/v1.3.0/Startplus_V130_DRM.apk')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                Download for Android
+            </button>
+
+            <a href="https://telegram.me/+PZX1BE3K1fc0OWE1" target="_blank" class="btn" style="background: linear-gradient(135deg, #0088cc, #00aaff); border: none; box-shadow: 0 4px 15px rgba(0, 136, 204, 0.3); text-decoration: none; margin-top: 1rem;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white" stroke="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.18-.08-.05-.19-.02-.27 0-.11.03-1.93 1.23-5.46 3.62-.51.35-.98.52-1.4.51-.46-.01-1.35-.26-2.01-.48-.81-.27-1.46-.42-1.4-.88.03-.23.33-.48.89-.75 3.51-1.53 5.86-2.54 7.05-3.04 3.35-1.39 4.05-1.63 4.51-1.64.1 0 .32.02.46.14.12.1.15.24.16.35-.01.07-.01.16-.02.26z"/></svg>
+                Join Telegram Group
+            </a>
+        </div>
+
+        <div class="progress-wrapper" id="progressWrapper">
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="progress-text">
+                Downloading for <span id="deviceType"></span>... <span id="progressText">0%</span>
+            </div>
+        </div>
+
+        <div class="stats">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+            <span class="download-count" id="downloadCount">6,557</span> 
+            <span>Total Downloads</span>
+        </div>
+    </div>
+
+    <script>
+        function startDownload(device, fileName) {
+            // Hide buttons, show progress
+            document.getElementById('button-group').style.display = 'none';
+            document.getElementById('progressWrapper').style.display = 'block';
+            document.getElementById('deviceType').innerText = device;
+            
+            let progress = 0;
+            const progressBar = document.getElementById('progressBar');
+            const progressText = document.getElementById('progressText');
+            
+            // Simulate download progress
+            const interval = setInterval(() => {
+                // Random increment between 2 and 10
+                progress += Math.floor(Math.random() * 8) + 2;
+                
+                if (progress >= 100) {
+                    progress = 100;
+                    clearInterval(interval);
+                    
+                    // Update UI
+                    progressBar.style.width = '100%';
+                    progressText.innerText = 'Complete!';
+                    
+                    // Increment counter on server
+                    fetch('download.php?action=increment')
+                        .then(response => response.json())
+                        .then(data => {
+                            // Format number with commas
+                            document.getElementById('downloadCount').innerText = data.downloads.toLocaleString();
+                            
+                            // Trigger actual download (same file for both as per instructions)
+                            const link = document.createElement('a');
+                            link.href = fileName;
+                            link.download = fileName;
+                            document.body.appendChild(link);
+                            link.click();
+                            document.body.removeChild(link);
+
+                            // Reset UI after a delay
+                            setTimeout(() => {
+                                document.getElementById('button-group').style.display = 'block';
+                                document.getElementById('progressWrapper').style.display = 'none';
+                                progressBar.style.width = '0%';
+                                progressText.innerText = '0%';
+                            }, 3000);
+                        })
+                        .catch(err => console.error('Error:', err));
+                } else {
+                    progressBar.style.width = progress + '%';
+                    progressText.innerText = progress + '%';
+                }
+            }, 100); // Update every 100ms
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,20 @@
+{
+    "server_name": "MatchStream",
+    "kickoff_time": "2026-08-08T21:00",
+    "overload_message": "Main Server is currently overloaded due to high traffic (1M+ Viewers).",
+    "fake_player_gif": "",
+    "servers": [
+        {
+            "id": 1,
+            "name": "Server 1 (High Speed)",
+            "url": "https://live.matchstream.my.id/",
+            "status": "Online"
+        },
+        {
+            "id": 2,
+            "name": "DOWNLOAD APP ANDROID & SMART TV",
+            "url": "/app/download.php",
+            "status": "Online"
+        }
+    ]
+}
